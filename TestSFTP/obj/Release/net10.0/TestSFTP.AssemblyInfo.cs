@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TestSFTP")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e9bfa5bc315a39748df0c0de3cf0a92acef1cadd")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+89962a5e158ed33a9f2667dca8cca3d53ac8f81e")]
 [assembly: System.Reflection.AssemblyProductAttribute("TestSFTP")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TestSFTP")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
